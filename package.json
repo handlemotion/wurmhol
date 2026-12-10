@@ -27,16 +27,16 @@
     "prepare": "node scripts/install-git-hooks.mjs"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@oxlint/plugins": "1.91.0",
-    "@types/node": "^26.6.6",
+    "@changesets/cli": "^3.1.0",
+    "@oxlint/plugins": "1.97.0",
+    "@types/node": "^26.6.11",
     "jsonc-parser": "^3.3.1",
-    "oxfmt": "0.76.0",
-    "turbo": "^2.11.10",
+    "oxfmt": "0.82.0",
+    "turbo": "^2.11.14",
     "typescript": "7.0.2",
-    "undici": "^8.12.4",
+    "undici": "^8.14.1",
     "vite-plus": "catalog:",
-    "wrangler": "^4.160.0",
+    "wrangler": "^4.172.1",
     "ws": "^8.22.2"
   },
   "engines": {
